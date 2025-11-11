@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const API_URL = 'http://localhost:3000/api';
+    const API_URL = 'https://domestic-help-backend.onrender.com/api';
 
     // --- Global Selectors ---
     const pages = document.querySelectorAll('.page');
